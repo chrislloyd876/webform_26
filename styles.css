@@ -40,3 +40,14 @@
 .logo-img{
     width: 30%;
 }
+
+.logo-link{
+    position: absolute;
+    bottom: 2rem;
+    text-align: center;
+    width: stretch;
+    color: #ffffff;
+    font-size: 2rem;
+    background-color: #000000;
+    opacity: 0.7;
+}
