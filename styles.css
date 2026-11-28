@@ -1,0 +1,42 @@
+@font-face {
+    font-family: 'Hoshiko Satsuki';
+    src: url('fonts/hoshiko_satsuki/HoshikoSatsuki.woff2') format('woff2'),
+        url('fonts/hoshiko_satsuki/HoshikoSatsuki.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    font-family: 'Hoshiko Satsuki';
+}
+
+.display-img{
+    width: 50vw;
+    height: 100vh;
+}
+
+.display{
+    position: relative;
+    width: 50vw;
+    height: 100vh;
+}
+
+.logo-div{
+    position: absolute;
+    top: 8rem;
+    text-align: center;
+    width: stretch;
+    opacity: 0.6;
+    background: #000000;
+    color: #ffffff;
+    font-size: 3rem;
+}
+
+#logo p{
+    margin: 0;
+}
+
+.logo-img{
+    width: 30%;
+}

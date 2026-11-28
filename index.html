@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Sign-up Webform</title>
+    <link rel="stylesheet" href="styles.css"/>
+
+  </head>
+
+  <body>
+    <div class="display">
+      <img class='display-img' src="images/karate_belt.jpg" alt="Karate instructor tightening black belt"/>
+      <div class="logo-div">
+        <img class="logo-img" src="images/odin-lined.png" alt="Odin Project logo"/>
+        <span id="logo"><p>The Odin Project</p></span>
+      </div>
+    </div>
+    <form>
+  <div>
+    <label for="choose">Would you prefer a banana or a cherry? *</label>
+    <input
+      type="text"
+      id="choose"
+      name="i-like"
+      required
+      minlength="6"
+      maxlength="6" />
+  </div>
+  <div>
+    <label for="number">How many would you like?</label>
+    <input type="number" id="number" name="amount" value="1" min="1" max="10" />
+  </div>
+  <div>
+    <button>Submit</button>
+  </div>
+</form>
+  </body>
+</html>

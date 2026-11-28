@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Hoshiko Satsuki';
+    src: url('HoshikoSatsuki.woff2') format('woff2'),
+        url('HoshikoSatsuki.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
