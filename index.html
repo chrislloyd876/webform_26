@@ -20,24 +20,61 @@
            at <a href="https://unsplash.com/" target="_blank">Unsplash</a></p>
       </div>
     </div>
-    <form>
-  <div>
-    <label for="choose">Would you prefer a banana or a cherry? *</label>
-    <input
-      type="text"
-      id="choose"
-      name="i-like"
-      required
-      minlength="6"
-      maxlength="6" />
-  </div>
-  <div>
-    <label for="number">How many would you like?</label>
-    <input type="number" id="number" name="amount" value="1" min="1" max="10" />
-  </div>
-  <div>
-    <button>Submit</button>
-  </div>
-</form>
+    <section class="sign-up">
+      <div class="sup-row">
+        <p>This is not a real online service!
+          You know you need something like this in your life
+        to help you realize your deepest dreams.</p>
+        <p>Sign up <em>NOW</em> to get started.</p>
+        
+        <p>
+          You know you want to! ;-)
+        </p>
+      </div>
+      <form action="." method="post">
+        <fieldset>
+          <legend>Let's do This</legend>
+          <div class="form-row">
+            <label for="first-name">FIRST NAME</label>
+            <input type="text" id="first-name" name="first-name">
+
+            <label for="last-name">LAST NAME</label>
+            <input type="text" id="last-name" name="last-name">
+          </div>
+          <div class="form-row">
+            <label for="mail">EMAIL</label>
+            <input type="email" id="mail" name="email">
+
+            <label for="phone">PHONE NUMBER</label>
+            <input type="number" id="phone" name="phone">
+          </div>
+          <div class="form-row">
+            <label for="password">PASSWORD</label>
+            <input type="password" id="password" name="password">
+
+            <label for="confirm">CONFIRM PASSWORD</label>
+            <input type="password" id="confirm" name="confirm">
+          </div>
+        </fieldset>
+        <div>
+          <label for="choose">Would you prefer a banana or a cherry? *</label>
+          <input
+            type="text"
+            id="choose"
+            name="i-like"
+            required
+            minlength="6"
+            maxlength="6" />
+        </div>
+        <div>
+          <label for="number">How many would you like?</label>
+          <input type="number" id="number" name="amount" value="1" min="1" max="10" />
+        </div>
+        <div>
+          <button>Submit</button>
+        </div>
+      </form> 
+    </section>
+    
   </body>
 </html>
