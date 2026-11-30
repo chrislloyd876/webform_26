@@ -77,8 +77,13 @@ button {
     box-sizing: border-box;
 }
 
+fieldset{
+    background-color: #ffffff;
+}
+
 .form-row{
     margin-bottom: 20px;
+    margin-left: 1.5em;
     display: flex;
     justify-content: flex-start;
     gap: 50px;
@@ -88,4 +93,56 @@ button {
     display: flex;
     flex-direction: column;
     gap: 5px;
+}
+
+.sup-row{
+    padding: 40px;
+    font-size: 1.5em;
+}
+
+.sign-up{
+    background-color: rgb(245, 241, 241);
+}
+
+.submit-section{
+    padding: 40px;
+}
+.submit-section button{
+    width: 150px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    color: white;
+    background-color: #000000;
+
+    margin-top: 2em;
+
+    border: none;
+    border-radius: 3px;
+
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+button:hover{
+    color: black;
+    background-color: rgb(110, 110, 207);
+}
+
+input{
+    line-height: 1.5rem;
+    width: 250px;
+    border: 2px solid #E5E7EB;
+    border-radius: 3px;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus
+{
+    border-color: #7494d3;
+    box-shadow: 0 2px 8px rgba(10, 62, 231, 0.466);
 }
