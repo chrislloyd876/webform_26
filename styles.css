@@ -60,3 +60,32 @@ body{
 a:hover{
     color: skyblue;
 }
+
+form{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+input,
+button {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.info-section{
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.form-row{
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
