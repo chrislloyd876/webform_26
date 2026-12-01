@@ -114,6 +114,9 @@ label{
     padding: 40px;
 }
 
+.submit-section a{
+    text-decoration: none;
+}
 .submit-section button{
 
     font-size: 16px;
@@ -153,12 +156,12 @@ input[type="password"]:focus
     box-shadow: 0 2px 8px rgba(10, 62, 231, 0.466);
 }
 
-input:valid
+input:user-valid
 {
     border: 2px solid rgb(0, 128, 0);
 }
 
-input:required:invalid
+input:required:user-invalid
 {
     border: 2px solid rgb(128, 0, 0);
     box-shadow: none;

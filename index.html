@@ -34,21 +34,23 @@
       <form action="." method="post" class="info-section">
         <fieldset>
           <h2>Sign up here!</h2>
+          <p><em>Please fill in all fields labelled with an asterisk (*).</em></p>
           <div class="form-row">
             <div class="info">
-              <label for="first-name">FIRST NAME</label>
+              <label for="first-name">*FIRST NAME</label>
               <input type="text" id="first-name" name="first-name" required>
             </div>
 
             <div class="info">
-              <label for="last-name">LAST NAME</label>
+              <label for="last-name">*LAST NAME</label>
               <input type="text" id="last-name" name="last-name" required>
             </div>
           </div>
           <div class="form-row">
             <div class="info">
-              <label for="mail">EMAIL</label>
-              <input type="email" id="mail" name="email" 
+              <label for="mail">*EMAIL</label>
+              <input type="email" id="mail" name="email"
+              title="Please enter a valid email address. Eg: username@example.com" 
               required
               placeholder="username@example.com">
             </div>
@@ -58,28 +60,36 @@
               <input type="tel" id="phone" name="phone"
               pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" 
               placeholder="123-456-7890"
-              title="Please enter a phone number in the format 123-456-7890"
-              required >
+              title="Please enter a phone number in the format 123-456-7890">
             </div>
           </div>
           <div class="form-row">
             <div class="info">
-              <label for="password">PASSWORD</label>
+              <label for="password">*PASSWORD</label>
               <input type="password" 
                      id="password"
                      name="password"
+                     minlength="8"
+                     pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                     title="Must contain at least one number, one uppercase and lowercase letter, and at least 8 characters."
                      required>
             </div>
 
             <div class="info">
-              <label for="confirm">CONFIRM PASSWORD</label>
-              <input type="password" id="confirm" name="confirm">
+              <label for="confirm">*CONFIRM PASSWORD</label>
+              <input type="password" 
+                    id="confirm" 
+                    name="confirm"
+                    minlength="8"
+                    pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                    title="Must contain at least one number, one uppercase and lowercase letter, and at least 8 characters."
+                    required>
             </div>
           </div>
         </fieldset>
         <div class="submit-section">
           <button>Create Account</button>
-          <p>Already have an account? log in <a href=".">here</a>.</p>
+          <p>Already have an account? <a href=".">Log in here</a>.</p>
         </div>
       </form> 
     </section>
