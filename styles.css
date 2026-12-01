@@ -152,3 +152,14 @@ input[type="password"]:focus
     border-color: #7494d3;
     box-shadow: 0 2px 8px rgba(10, 62, 231, 0.466);
 }
+
+input:valid
+{
+    border: 2px solid rgb(0, 128, 0);
+}
+
+input:required:invalid
+{
+    border: 2px solid rgb(128, 0, 0);
+    box-shadow: none;
+}
